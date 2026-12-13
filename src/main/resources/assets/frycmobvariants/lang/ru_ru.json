@@ -1,0 +1,143 @@
+{
+  "entity.frycmobvariants.armored_spider": "Бронированный паук",
+  "entity.frycmobvariants.undead_warrior": "Мёртвый воин",
+  "entity.frycmobvariants.forgotten": "Забытый",
+  "entity.frycmobvariants.cave_creeper": "Пещерный крипер",
+  "entity.frycmobvariants.executioner": "Палач",
+  "entity.frycmobvariants.explorer": "Исследователь",
+  "entity.frycmobvariants.frozen_zombie": "Замороженный зомби",
+  "entity.frycmobvariants.nightmare": "Кошмар",
+  "entity.frycmobvariants.tropical_spider": "Тропический паук",
+  "entity.frycmobvariants.infected_piglin": "Заражённый пиглин",
+  "entity.frycmobvariants.infected_piglin_brute": "Заражённый брутальный пиглин",
+  "entity.frycmobvariants.soul_stealer": "Похититель душ",
+  "entity.frycmobvariants.corsair": "Корсар",
+  "entity.frycmobvariants.lava_slime": "Лавовый слизень",
+  "entity.frycmobvariants.toxic_slime": "Токсичный слизень",
+  "entity.frycmobvariants.bloated_corpse": "Раздутый труп",
+  "entity.frycmobvariants.zombified_piglin_brute": "Зомбифицированный брутальный пиглин",
+
+  "item.frycmobvariants.forgotten_spawn_egg": "Яйцо призыва забытого",
+  "item.frycmobvariants.undead_warrior_spawn_egg": "Яйцо призыва мёртвого воина",
+  "item.frycmobvariants.armored_spider_spawn_egg": "Яйцо призыва бронированного паука",
+  "item.frycmobvariants.cave_creeper_spawn_egg": "Яйцо призыва пещерного паука",
+  "item.frycmobvariants.executioner_spawn_egg": "Яйцо призыва палача",
+  "item.frycmobvariants.explorer_spawn_egg": "Яйцо призыва исследователя",
+  "item.frycmobvariants.frozen_zombie_spawn_egg": "Яйцо призыва замороженного зомби",
+  "item.frycmobvariants.nightmare_spawn_egg": "Яйцо призыва кошмара",
+  "item.frycmobvariants.tropical_spider_spawn_egg": "Яйцо призыва тропического слизня",
+  "item.frycmobvariants.infected_piglin_spawn_egg": "Яйцо призыва заражённого пиглина",
+  "item.frycmobvariants.infected_piglin_brute_spawn_egg": "Яйцо призыва заражённого брутального пиглина",
+  "item.frycmobvariants.corsair_spawn_egg": "Яйцо призыва корсара",
+  "item.frycmobvariants.soul_stealer_spawn_egg": "Яйцо призыва похитителя душ",
+  "item.frycmobvariants.lava_slime_spawn_egg": "Яйцо призыва лавового слизня",
+  "item.frycmobvariants.toxic_slime_spawn_egg": "Яйцо призыва токсичного слизня",
+  "item.frycmobvariants.bloated_corpse_spawn_egg": "Яйцо призыва раздутого трупа",
+  "item.frycmobvariants.zombified_piglin_brute_spawn_egg": "Яйцо призыва зомбифицированного брутального пиглина",
+
+  "text.autoconfig.frycmobvariants.title": "Конфигурация Mob Variants",
+  "text.autoconfig.frycmobvariants.category.cave": "Подземные",
+  "text.autoconfig.frycmobvariants.category.biome": "Биомы",
+  "text.autoconfig.frycmobvariants.category.nether": "Незер",
+  "text.autoconfig.frycmobvariants.category.mobattributes": "Аттрибуты мобов",
+  "text.autoconfig.frycmobvariants.category.other": "Другое",
+
+  "text.autoconfig.frycmobvariants.option.zombieToForgottenConvertLevelY": "Преобразовать зомби в забытых при выбранном значении уровня Y: [/reload Required]",
+
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertZombieUnderSelectedYLevel": "Фиксировать шанс превращения зомби в забытых при уровне Y, выбранном в предыдущем параметре: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertZombieUnderSelectedYLevel.@Tooltip": "Если это значение меньше 0, вероятность преобразования увеличивается на 1% с каждым уровнем Y, который ниже значения, указанного в предыдущем параметре",
+
+  "text.autoconfig.frycmobvariants.option.spiderToArmoredSpiderConvertLevelY": "Преобразовать пауков в бронированных пауков при выбранном значении уровня Y: [/reload Required]",
+
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertSpiderUnderSelectedYLevel": "Фиксировать шанс превращения пауков в бронированных пауков при уровне Y, выбранном в предыдущем параметре: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertSpiderUnderSelectedYLevel.@Tooltip": "Если это значение меньше 0, вероятность преобразования увеличивается на 1% с каждым уровнем Y, который ниже значения, указанного в предыдущем параметре",
+
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertSkeletonUnderSelectedYLevel": "Фиксировать шанс превращения скелетов в мёртвых воинов при уровне Y, выбранном в предыдущем параметре: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertSkeletonUnderSelectedYLevel.@Tooltip": "Если это значение меньше 0, вероятность преобразования увеличивается на 1% с каждым уровнем Y, который ниже значения, указанного в предыдущем параметре",
+
+  "text.autoconfig.frycmobvariants.option.skeletonToUndeadWarriorConvertLevelY": "Преобразовать скелетов в мёртвых воинов при выбранном значении уровня Y: [/reload Required]",
+
+  "text.autoconfig.frycmobvariants.option.creeperToCaveCreeperConvertLevelY": "Преобразовать криперов в пещерных криперов при выбранном значении уровня Y: [/reload Required]",
+
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertCreeperUnderSelectedYLevel": "Фиксировать шанс превращения криперов в пещерных криперов при уровне Y, выбранном в предыдущем параметре: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.fixedChanceToConvertCreeperUnderSelectedYLevel.@Tooltip": "Если это значение меньше 0, вероятность преобразования увеличивается на 1% с каждым уровнем Y, который ниже значения, указанного в предыдущем параметре",
+
+  "text.autoconfig.frycmobvariants.option.witherSkeletonConvertChance": "Шанс преобразовать визер-скелета в палача: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.ghastConvertChance": "Шанс преобразовать гаста в кошмара: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.piglinConvertChance": "Шанс преобразовать пиглина в заражённого: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.piglinBruteConvertChance": "Шанс преобразовать брутального пиглина в заражённого: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.skeletonToSoulStealerConvertChance": "Шанс преобразовать скелета в похитителя душ: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.magmaCubeToLavaSlimeConvertChance": "Шанс преобразовать магмового куба в лавового слизня: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.zombifiedPiglinConvertChance": "Шанс преобразовать зомбифицированного пиглина в брутальный тип: [/reload Required]",
+
+  "text.autoconfig.frycmobvariants.option.zombieToExplorerConvertChance": "Шанс превратить зомби в исследователя в джунглях или в заросших пещерах: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.zombieToFrozenZombieConvertChance": "Шанс преобразовать зомби в замороженного зомби в снежных биомах: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.spiderToTropicalSpiderConvertChance": "Шанс превратить паука в тропического паука в джунглях: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.slimeToToxicSlimeConvertChance": "Шанс преобразовать слизня в токсичного слизня в мангровом болоте: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.skeletonToCorsairConvertChance": "Шанс превратить скелета в корсара в океане или на пляже: [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.skeletonToCorsairConvertChance.@Tooltip": "Для скелетов, появляющихся в океане или на пляже. Не влияет на корсаров, появляющихся на затонувших кораблях",
+  "text.autoconfig.frycmobvariants.option.zombieToBloatedCorpseConvertChance": "Шанс преобразовать зомби в раздутый труп в болотах: [/reload Required]",
+
+  "text.autoconfig.frycmobvariants.option.corsairWeapons": "Оружия корсара [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.corsairWeapons.@Tooltip": "Список оружия, с которым может появляться Корсар, в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.soulStealersBaseMagicDamage": "Дополнительный магический урон, наносимый похитителем душ",
+  "text.autoconfig.frycmobvariants.option.soulStealersBaseMagicDamage.@Tooltip": "На нормальной сложности это значение увеличивается на 1. На Сложном — 3.",
+
+  "text.autoconfig.frycmobvariants.option.timeToRemoveLavaLeftByLavaSlime": "Время убрать лаву, оставленную лавовым слизнем",
+  "text.autoconfig.frycmobvariants.option.timeToRemoveLavaLeftByLavaSlime.@Tooltip": "20 = 1 сек. Установите значение 10 (или меньше), чтобы лава не исчезала",
+
+  "text.autoconfig.frycmobvariants.option.bloatedCorpsesCloudPoisonDamageDifficulty": "Минимальный уровень сложности, при котором облако раздутого трупа наносит урон от яда",
+  "text.autoconfig.frycmobvariants.option.bloatedCorpsesCloudPoisonDamageDifficulty.@Tooltip": "Установите значение NONE, чтобы удалить урон от яда, наносимый облаком",
+
+  "text.autoconfig.frycmobvariants.option.convertZombiesToFrozenZombiesInPowderSnow": "Преобразовать зомби в замороженных зомби в рыхлом снегу",
+
+  "text.autoconfig.frycmobvariants.option.convertSkeletonsToCorsairsUnderwater": "Преобразовать скелетов в корсаров под водой",
+
+  "text.autoconfig.frycmobvariants.option.enableFrozenZombieConvertingToNormalZombie": "Включить превращение замороженного зомби в обычного зомби",
+  "text.autoconfig.frycmobvariants.option.enableFrozenZombieConvertingToNormalZombie.@Tooltip": "Замороженные зомби превращаются в обычных зомби после некоторого времени пребывания под воздействием солнечного света, огня или воды",
+
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes": "Аттрибуты мёртвого воина",
+
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.alwaysKeepEnchantedBow": "Всегда держать зачарованный лук",
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.alwaysKeepEnchantedBow.@Tooltip": "Скелеты с зачарованным луком всегда превращаются в мёртвых воинов с луком",
+
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorWeapons": "Оружия мёртвого воина [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorWeapons.@Tooltip": "Список оружия, с которым может появляться мёртвый воин в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorsArrowEffect": "Список статусных эффектов, которые могут накладываться стрелами мёртвого воина [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorsArrowEffect.@Tooltip": "Эффект статуса, продолжительность и коэффициент усиления, разделенные точкой с запятой: 'StatusEffect;duration;amplifier;StatusEffect;duration;amplifier;[...]'",
+
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorsMinTippedArrowsCount": "Минимальное количество стрел с наконечниками, с которыми может появиться мёртвый воин",
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorsMaxTippedArrowsCount": "Максимальное количество стрел с наконечниками, с которыми может появиться мёртвый воин",
+
+  "text.autoconfig.frycmobvariants.option.undeadWarriorAttributes.undeadWarriorsTippedArrowDropChancePerTippedArrowHeld": "Шанс выпадения стрелы с наконечником у мёртвого воина за каждую имеющуюся стрелу с наконечником",
+
+  "text.autoconfig.frycmobvariants.option.soulStealerWeapons": "Оружия похитителя душ [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.soulStealerWeapons.@Tooltip": "Список оружия, с которым может появляться похититель душ в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerWeapons": "Оружия палача [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerWeapons.@Tooltip": "Список оружия, с которым может появляться палач в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerHelmets": "Шлемы палача [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerHelmets.@Tooltip": "Список шлемов, с которым может появляться палач в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerChestplates": "Нагрудники палача [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerChestplates.@Tooltip": "Список нагрудников, с которым может появляться палач в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerLeggings": "Поножи палача [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerLeggings.@Tooltip": "Список понож, с которым может появляться палач в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerBoots": "Ботинки палача [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.executionerAttributes.executionerBoots.@Tooltip": "Список ботинок, с которым может появляться палач в следующем порядке: 'Item;Chance;Item;Chance' \n Сумма вероятностей не может превышать 1,0",
+
+  "text.autoconfig.frycmobvariants.option.executionerAttributes": "Аттрибуты палача",
+
+  "text.autoconfig.frycmobvariants.option.minYLevelForBiomeVariants": "Минимальный уровень Y для преобразования варианта биома [/reload Required]",
+  "text.autoconfig.frycmobvariants.option.minYLevelForBiomeVariants.@Tooltip": "На преобразование мобов не влияет биом на данном уровне Y, за исключением случаев, когда они появляются в одном из пещерных биомов, в которых они могут преобразовываться",
+
+  "text.autoconfig.frycmobvariants.option.convertMobsSpawnedByNormalSpawner": "Преобразовать мобов, порождённых обычным рассадником монстров",
+  "text.autoconfig.frycmobvariants.option.convertMobsSpawnedByTrialSpawner": "Преобразовать мобов, порождённых рассадником испытаний",
+  "text.autoconfig.frycmobvariants.option.convertMobsSpawnedBySpawnEgg": "Преобразовать мобов, порождённых яйцом призыва",
+  "text.autoconfig.frycmobvariants.option.convertMobsSpawnedByCommand": "Преобразовать мобов, порождённых командой"
+}
